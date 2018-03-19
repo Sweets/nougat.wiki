@@ -21,6 +21,6 @@ Any other dependency for Nougat is optional, but required depending on your want
 ```
 $ git clone https://github.com/Sweets/nougat
 $ cd nougat
-$ sudo cp nougat /usr/bin/nougat
+$ sudo cp nougat.sh /usr/bin/nougat
 $ sudo chmod +x /usr/bin/nougat
 ```
