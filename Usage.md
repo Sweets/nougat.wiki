@@ -1,12 +1,20 @@
 # General Usage
 
-Nougat at least have one backend and its dependencies supplied to run. You also need to export the screenshot directory for Nougat to save screenshots to.
+Nougat at least have one backend and its dependencies supplied to run. 
 
-You must export the `NOUGAT_SCREENSHOT_DIRECTORY` in either an rc file for your desired shell, or a profile file before using Nougat.
+On your first run, Nougat will create a configuration file at `$HOME/.config/nougat`, where the default screenshot location, organization policy, and linking policy are put.
+
+The organization policy defines how Nougat will store screenshots, and the linking policy defines how Nougat will link them.
+
+The default configuration file is below, should you need it.
 
 ```
-export NOUGAT_SCREENSHOT_DIRECTORY="$HOME/Screenshots"
+NOUGAT_SCREENSHOT_DIRECTORY="$HOME/Screenshots"
+NOUGAT_ORGANIZATION_POLICY="${year}/${month}/${day}/${hour}:${minute}:${second}${suffix}"
+NOUGAT_LINKING_POLICY="All/${year}-${month}-${day}.${hour}:${minute}:${second}${suffix}"
 ```
+
+Users coming from v1 will have their configuration generated based on their previous NOUGAT_SCREENSHOT_DIRECTORY environment variable.
 
 While it doesn't break anything, it's recommended that you don't leave a trailing slash in the screenshot directory.
 The following command-line options, as well as any combination of them, can be used to take a screenshot.
@@ -18,12 +26,10 @@ The following command-line options, as well as any combination of them, can be u
 |-h|The general help command for Nougat.|
 |-f|Takes a fullscreen screenshot.|
 |-s|Does not output the file's path.|
-|-u|Hides the cursor. (maim backend only)|
 |-t|Places the screenshot in `/tmp` rather than the set directory.|
 |-c|Copies to the image to the clipboard.|
 |-b [maim\|scrot\|imagemagick]|Specifies which backend should be used when taking a screenshot.|
-|-S|Selects images based on a user-specified string.* (this will likely be removed in the next Nougat update.)|
-|-p|Cleans symlinks that point to nowhere in the `all` subdirectory.*|
+|-p|Cleans symlinks that point to nowhere in the link directory.*|
 
 \* Does not take a screenshot.
 
