@@ -10,7 +10,7 @@ NOUGAT_LINKING_POLICY="All/${year}-${month}-${day}.${hour}:${minute}:${second}${
 
 # Screenshot Directory
 
-This is the main directory where screenshots will be placed. Screenshots are only directly placed here if there is no directories in the organization policy. If there is, Nougat will create the appropriate directories as defined by the organization policy.
+This is the main directory where screenshots will be placed. Screenshots are only directly placed here if there are no directories in the organization policy. If there are, Nougat will create the appropriate directories as defined by the organization policy.
 
 The default directory is set to `$HOME/Screenshots`
 
