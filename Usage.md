@@ -1,8 +1,8 @@
 # General Usage
 
-Nougat at least have one backend and its dependencies supplied to run. 
+Nougat needs at least one backend to run. 
 
-On your first run, Nougat will create a configuration file at `$HOME/.config/nougat`, where the default screenshot location, organization policy, and linking policy are put.
+On your first run, Nougat will create a configuration file at `$HOME/.config/nougat`, where the default screenshot location, organization policy, and linking policy are set.
 
 The organization policy defines how Nougat will store screenshots, and the linking policy defines how Nougat will link them.
 
