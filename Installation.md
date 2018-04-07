@@ -7,7 +7,7 @@ Any other dependency for Nougat is optional, but required depending on your want
 |-|-|
 |maim backend|maim|
 |scrot backend|scrot|
-|imagemagick backed|imagemagick, slop|
+|imagemagick backend|imagemagick, slop|
 |copy-to-clipboard|xclip|
 
 # Prebuilt Packages
