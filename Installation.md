@@ -14,7 +14,7 @@ Any other dependency for Nougat is optional, but required depending on your want
 
 |Source|Package name|
 |-|-|
-|AUR|nougat-git|
+|AUR|[nougat-git](https://aur.archlinux.org/packages/nougat-git/)|
 
 # Via Git
 
