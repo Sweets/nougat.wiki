@@ -27,6 +27,8 @@ The linking policy is completely optional, but it is the directory where symlink
 
 If a linking policy is defined as `all/${year}-${month}-${day}-${hour}:${minute}:${second}${suffix}`, then an image taken at 5:42:01 on March 3rd, 2017 will have a symlink to it created at `$NOUGAT_SCREENSHOT_DIRECTORY/all/2017-March-3-5:42:01.png`
 
+To **disable** screenshot linking simply remove or comment out (by placing a `#` in front of it) the `NOUGAT_LINKING_POLICY`.
+
 # Variables
 
 There are a set of variables that can be used by either policies, such variables are defined below.
