@@ -9,6 +9,7 @@ Any other dependency for Nougat is optional, but required depending on your want
 |scrot backend|scrot|
 |imagemagick backend|imagemagick, slop|
 |copy-to-clipboard|xclip|
+|focused monitor|xdotool, xrandr|
 
 # Prebuilt Packages
 
