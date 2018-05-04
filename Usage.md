@@ -12,6 +12,9 @@ The default configuration file is below, should you need it.
 NOUGAT_SCREENSHOT_DIRECTORY="$HOME/Screenshots"
 NOUGAT_ORGANIZATION_POLICY="${year}/${month}/${day}/${hour}:${minute}:${second}${suffix}"
 NOUGAT_LINKING_POLICY="All/${year}-${month}-${day}.${hour}:${minute}:${second}${suffix}"
+MAIM_BACKEND_OPTIONS=""
+SCROT_BACKEND_OPTIONS=""
+IMAGEMAGICK_BACKEND_OPTIONS=""
 ```
 
 Users coming from v1 will have their configuration generated based on their previous NOUGAT_SCREENSHOT_DIRECTORY environment variable.
@@ -30,12 +33,13 @@ The following command-line options, as well as any combination of them, can be u
 |-c|Copies to the image to the clipboard.|
 |-b [maim\|scrot\|imagemagick]|Specifies which backend should be used when taking a screenshot.|
 |-p|Cleans symlinks that point to nowhere in the link directory.*|
+|-m|Screenshots the currently focused monitor|
 
 \* Does not take a screenshot.
 
 # Troubleshooting
 
-### I've just installed Nougat, and set it to a keybinding, but it doesn't work with the keybinding.
+### I've just installed Nougat, and set it to a keybinding, but it doesn't work with the keybinding. (v1)
 
 First ensure that you meet the dependencies of at least one backend. If you've exported the screenshot directory, you will be required to logout and log back in.
 
